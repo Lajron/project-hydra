@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="Hydra.Api/Hydra.Api.csproj" />
+  <Project Path="Hydra.Api/Hydra.Api.csproj">
+    <BuildDependency Project="Hydra.Core/Hydra.Core.csproj" />
+  </Project>
+  <Project Path="Hydra.Core/Hydra.Core.csproj" />
+  <Project Path="Hydra.Pipeline/Hydra.Pipeline.csproj" />
 </Solution>

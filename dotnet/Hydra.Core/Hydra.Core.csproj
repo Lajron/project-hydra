@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="Adapters\BackgroundJobs\" />
+      <Folder Include="Adapters\Cache\" />
+      <Folder Include="Adapters\Email\" />
+      <Folder Include="Adapters\Clients\" />
+      <Folder Include="Adapters\Identity\" />
+      <Folder Include="Adapters\Notifications\" />
+      <Folder Include="Adapters\Persistence\" />
+      <Folder Include="Adapters\Storage\" />
+      <Folder Include="Domain\Entities\" />
+      <Folder Include="Domain\Exceptions\" />
+      <Folder Include="Domain\Primitives\" />
+      <Folder Include="Domain\ValueObjects\" />
+      <Folder Include="Features\Pipeline\Behaviors\" />
+      <Folder Include="Features\Pipeline\Dispatcher\" />
+      <Folder Include="Features\Pipeline\Events\" />
+      <Folder Include="Shared\Extensions\" />
+      <Folder Include="Shared\Mapping\" />
+      <Folder Include="Shared\Pagination\" />
+      <Folder Include="Shared\Response\" />
+      <Folder Include="Shared\Specifications\" />
+    </ItemGroup>
+
+</Project>
